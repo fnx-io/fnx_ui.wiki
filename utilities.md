@@ -8,7 +8,7 @@ Use classes fs-s, fs-m, fs-l, fs-xl, etc. to change font-size. Align text (text-
 **Padding, margin, border:**
 http://demo.fnx.io/fnx_ui/css/demo_utils.html
 
-Use padding--top, padding--small--left, padding--big--bottom, margin-*, border--left, border--vertical etc to fine tune your UI. "big" padding or margin has the size of input or button height, icon etc, so it keeps "rhytm".
+Use padding--top, padding--small--left, padding--big--bottom, margin-*, border--left, border--vertical etc to fine tune your UI. "Big" padding (margin) has the same size as the height of an input or a button.
 
 **Shadows:**
 http://demo.fnx.io/fnx_ui/css/demo_shadows.html
