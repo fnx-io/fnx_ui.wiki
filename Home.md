@@ -10,7 +10,8 @@
 ## CSS
 - [[utilities]]
 - [[colors and themes]]
-- [[typography and icons]]
+- [[item]] - basic widget, don't skip it
+- [[icons]]
 - [[grid, flex, layouts|grid-flex-layouts]]
 - [[forms]]
 
