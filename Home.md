@@ -9,10 +9,10 @@
 
 ## CSS
 - [[utilities]]
+- [[colors and themes]]
 - [[typography and icons]]
 - [[grid, flex, layouts|grid-flex-layouts]]
 - [[forms]]
-- [[colors and themes]]
 
 ## ng2 components
 - [[forms|ng2_forms]]
