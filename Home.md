@@ -15,7 +15,11 @@
 - [[forms]]
 
 ## ng2 components
+- [[configuration]]
+- [[fnx-app]]
+- [[layouts|ng2_layouts]]
 - [[forms|ng2_forms]]
+- [[fnx-text]]
 - [[fnx-date]]
 - [[fnx-select]]
 - [[modals and toasts]]
